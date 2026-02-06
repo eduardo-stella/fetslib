@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Configurations>Debug;Release</Configurations>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <NeutralLanguage>pt-BR</NeutralLanguage>
+    <Authors>Eduardo Stella</Authors>
+    <Company>Rioclarense</Company>
+    <Version>2025.0</Version>
+  </PropertyGroup>
+
+</Project>
