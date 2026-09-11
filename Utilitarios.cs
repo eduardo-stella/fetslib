@@ -1,6 +1,4 @@
-﻿using System.Reflection;
-
-namespace fets_2025;
+﻿namespace fets_2025;
 
 public static class Utilitarios
 {
