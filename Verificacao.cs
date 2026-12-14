@@ -85,7 +85,7 @@ public static class Verificacao
   /// <param name="Obrigatorio">Informa se é obrigatório o preenchimento.</param>
   public static bool IsCNPJCPF(string CNPJCPF, bool Obrigatorio = true)
   {
-    string v = Formatacao.NumeroInteiroLimpo(CNPJCPF.Trim());
+    string v = Formatacao.SoLetraNumero(CNPJCPF.Trim());
     if (!Obrigatorio && v.Length == 0) return true;
 
     return v.Length switch
